@@ -1,0 +1,223 @@
+body {
+    background: #f4f4f9;
+    color: #2c2c2c;
+    font-family: "Segoe UI", Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 20px;
+    margin: 15px;
+    background: #4a90e2;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 18px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+.btn:hover {
+    background: #6bb3ff;
+    transform: scale(1.08);
+}
+
+.formulario {
+    width: 350px;
+    margin: 20px auto;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.1);
+}
+
+.formulario label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+    color: #333;
+}
+
+.formulario input, .formulario select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    background: #fafafa;
+    color: #333;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.img-form {
+    width: 220px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    opacity: 0.95;
+    transition: 0.3s;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.img-form:hover {
+    opacity: 1;
+    transform: scale(1.04);
+}
+
+.page-wrap {
+  max-width: 980px;
+  margin: 30px auto;
+  padding: 24px;
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+@media (max-width: 880px) {
+  .page-wrap { grid-template-columns: 1fr; padding: 16px; }
+}
+
+.side-card {
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  padding: 18px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.side-card .img-form {
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  border-radius: 10px;
+  display: block;
+  margin: 0 auto 12px;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.side-card .img-form:hover {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+.page-title {
+  margin: 0 0 12px;
+  font-size: 28px;
+  letter-spacing: 0.2px;
+  color: #333;
+}
+
+.form-card {
+  background: #ffffff;
+  border: 1px solid #e5e5e5;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.1);
+  transition: transform .18s ease;
+}
+.form-card:hover { transform: translateY(-4px); }
+
+.form-card label {
+  display: block;
+  margin: 10px 0 6px;
+  font-size: 14px;
+  color: #444;
+}
+
+.form-card input[type="text"],
+.form-card input[type="email"],
+.form-card textarea {
+  width: 100%;
+  padding: 10px 12px;
+  background: #fafafa;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  color: #333;
+  outline: none;
+}
+
+.form-card input:focus, .form-card textarea:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 8px rgba(74,144,226,0.35);
+}
+
+.form-card select {
+  width: 100%;
+  min-height: 90px;
+  padding: 10px;
+  background: #fafafa;
+  color: #333;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.form-card select option:checked {
+  background: #d9ecff;
+}
+
+.btn-primary {
+  background: linear-gradient(90deg,#4a90e2,#6bb3ff);
+  border: none;
+  padding: 12px 18px;
+  font-weight: 700;
+  border-radius: 10px;
+  cursor: pointer;
+  color: #fff;
+  box-shadow: 0 6px 12px rgba(74,144,226,0.25);
+  transition: transform .12s ease;
+}
+.btn-primary:hover { transform: translateY(-3px) scale(1.01); }
+
+.btn-ghost {
+  background: transparent;
+  border: 1px solid #b5b5b5;
+  color: #333;
+}
+
+.msg.success {
+  background: #d6f5e3;
+  color: #276749;
+  border: 1px solid #9de4c1;
+}
+
+.msg.error {
+  background: #ffe2e2;
+  color: #9c2a2a;
+  border: 1px solid #f5b4b4;
+}
+
+.exam-questions .q {
+  background: #ffffff;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #e5e5e5;
+}
+
+.progress {
+  height: 10px;
+  width: 100%;
+  background: #eaeaea;
+  border-radius: 8px;
+}
+.progress > span {
+  display: block;
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg,#4a90e2,#6bb3ff);
+  transition: width .45s ease;
+}
+
+.chip {
+  padding:6px 10px;
+  border-radius:999px;
+  background: #d9ecff;
+  color: #2c2c2c;
+  font-weight:600;
+  font-size:13px;
+}
+
+.help {
+  font-size: 13px;
+  color: #777;
+}
